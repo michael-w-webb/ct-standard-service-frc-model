@@ -10,7 +10,7 @@ This repository contains an open-source analytical workflow for examining histor
 
 The project estimates historical FRC bid prices using:
 - ISO-NE real-time electricity market conditions
-- natural gas market conditions
+- CT specific natural gas market conditions
 - Henry Hub forward-curve structure
 - historical procurement auction data
 
